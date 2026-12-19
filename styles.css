@@ -89,6 +89,17 @@ h2 { font-size: clamp(1.6rem,2.6vw,2.2rem); margin-bottom: 0; }
 .app-link:hover { text-decoration: underline; }
 .app-link:hover::after, .app-link:focus-visible::after { box-shadow: 0 0 0 2px var(--blue); }
 .apps .app-screen-trigger, .apps .actions a { position: relative; z-index: 2; }
+.mobile-gallery { grid-column: 1 / -1; margin-top: 30px; }
+.mobile-gallery h2 { font-size: 1.25rem; }
+.mobile-gallery .app-screens { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; }
+.app-guide { grid-column: 1 / -1; margin-top: 30px; border-top: 1px solid var(--line); }
+.app-guide section { padding-top: 24px; }
+.app-guide h2 { font-size: 1.12rem; margin-bottom: 8px; color: var(--navy); }
+.app-guide p { color: var(--muted); line-height: 1.75; margin: 0; max-width: 70ch; }
+@media (min-width: 900px) {
+  .app-guide section { display: grid; grid-template-columns: 30% 1fr; gap: 5%; }
+  .app-guide h2 { margin: 3px 0 0; }
+}
 .app-detail h1 { margin: 0; font-size: clamp(1.25rem, 3vw, 2rem); overflow-wrap: anywhere; }
 .app-detail .platform { font-size: .85rem; }
 .app-detail > p:not(.screens-label) { font-size: 1rem; }

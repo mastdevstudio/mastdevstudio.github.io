@@ -23,3 +23,5 @@ Při přidání aplikace aktualizujte kartu na úvodní stránce, rozcestník `p
 ## Stránky aplikací
 
 Každá karta v `index.html` má vlastní `id` a odkaz na `apps/<id>/`. Po úpravě karet nebo společné navigace spusťte v kořeni repozitáře `python3 scripts/app_pages.py` a uložte do Gitu i vygenerované soubory v `apps/`. GitHub Pages je pak obsluhuje přímo.
+
+Rozšířené texty pro jednotlivé stránky upravujte v `scripts/app_details.json`. Klíč odpovídá ID karty a každá dvojice obsahuje nadpis a odstavec. Poté znovu spusťte `python3 scripts/app_pages.py`.

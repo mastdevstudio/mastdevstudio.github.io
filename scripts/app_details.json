@@ -1,0 +1,39 @@
+{
+  "vyrobeno": [
+    ["Jak načíst kód", "Klepněte na Skenovat a při prvním použití povolte přístup k fotoaparátu. Namiřte jej na čárový kód EAN nebo UPC tak, aby se do záběru vešly všechny čáry. Pokud se lesklý obal blyští, zkuste ho mírně naklonit."],
+    ["Co znamená vlajka", "U načteného čísla se objeví název země a vlajka. Země odpovídá registraci kódu. Výrobek s českým kódem tak mohl vzniknout i v zahraničí. Pokud vás zajímá místo výroby, podívejte se také na údaj o původu přímo na obalu."],
+    ["Další výrobek", "Na obrazovce s výsledkem stačí znovu klepnout na Skenovat. Fotoaparát slouží pouze ke čtení kódu v zařízení. Aplikace nesbírá ani neodesílá osobní údaje."]
+  ],
+  "spoolguard": [
+    ["Jak zaevidovat cívku", "Na Macu zvolte Registrovat filament. Na iPhonu nebo iPadu otevřete Filamenty a klepněte na +. Zadejte výrobce, cenu a čistou hmotnost materiálu bez cívky a obalu. I dvě stejná balení evidujte zvlášť, abyste u každého viděli skutečný zůstatek."],
+    ["Kolik stál výtisk?", "Vyberte cívku a zvolte Přidat tisk. Zapište spotřebu v gramech včetně podpěr, vyberte příjemce a do poznámky uveďte název výtisku. Při ceně 500 Kč za kilogram vyjde materiál na 60gramový výtisk na 30 Kč. Z nové kilogramové cívky vám zbude 940 g."],
+    ["Zásoby a historie tisku", "Dashboard ukazuje počet aktivních cívek, hodnotu zásob a množství materiálu podle typu. V historii můžete vybrat období i příjemce a zvolit Export CSV. Do tabulky se přenesou jen vybrané tisky."],
+    ["Kam se poděla cívka?", "Nejprve zkontrolujte filtry a seznam Uzavřené a prázdné. Uzavřením cívky zachováte historii tisků a vyřadíte zbytek materiálu z dostupných zásob. Pokud jste cívku omylem smazali, otevřete na stejném zařízení Knihovnu, přejděte do Koše a zvolte Obnovit."],
+    ["iCloud a záloha", "Na zařízeních se stejným účtem Apple otevřete Knihovnu a zvolte Synchronizovat s iCloudem. Bez iCloudu zůstanou nové záznamy na zařízení. Pro samostatnou zálohu celé knihovny použijte Export databáze a uložte soubor SQLite. Před importem si zálohujte současná data, protože při zapnuté synchronizaci se změny přenesou i na ostatní zařízení."]
+  ],
+  "osmismerka": [
+    ["Kde začít hledat", "Vyberte obtížnost a spusťte novou hru. Vedle mřížky uvidíte seznam slov a počet těch, která už máte za sebou. Zkuste nejprve najít méně obvyklé písmeno z dlouhého slova a prohlédněte si všech osm směrů kolem něj."],
+    ["Co zbude po posledním slově", "Slova se mohou křížit a některá přečtete pozpátku. Po nalezení všech slov odhalí zbývající písmena tajenku. Na druhém snímku si můžete prohlédnout hotovou osmisměrku s výsledkem ZDARMA."],
+    ["Vlastní hádanka na papíře", "Zadejte jako tajenku třeba místo rodinného výletu. Na iPhonu, iPadu nebo Macu můžete osmisměrku uložit do PDF a poslat ostatním nebo ji vytisknout. Rozehraná hra i vlastní tajenka zůstávají na zařízení a k luštění nepotřebujete internet."]
+  ],
+  "ceska-dama": [
+    ["S kým budete hrát?", "V hlavní nabídce zvolte Proti počítači, nebo vyberte Dva hráči a střídejte se na jednom zařízení. Vedle šachovnice vidíte, kdo je na tahu a kolik kamenů každé barvě zbývá. Hrát můžete i bez připojení k internetu."],
+    ["Kdy má dáma přednost", "Pokud můžete přeskočit soupeřův kámen, musíte brát. Když může současně brát obyčejný kámen i dáma, přednost má dáma. Po skoku proto znovu prohlédněte diagonály ze svého nového pole. Může vás čekat další skok ve stejném tahu."],
+    ["Proč hlídat dlouhé diagonály", "Létající dáma se může po volné diagonále pohybovat přes více polí. Než posunete kámen, podívejte se, zda tím soupeřově dámě neuvolníte cestu k dalšímu skoku. Přesná pravidla české turnajové varianty najdete v nabídce Pravidla hry."]
+  ],
+  "zapalky-lg": [
+    ["První tah", "V nabídce vyberte hru proti počítači nebo ve dvou. Začínáte s 21 zápalkami. Číslem 1, 2 nebo 3 určíte, kolik jich v daném tahu vezmete. Počítadlo nahoře ukazuje, kolik jich ještě leží na stole."],
+    ["Co dělat se čtyřmi zápalkami?", "Když na vás přijdou čtyři zápalky, vezměte tři. Soupeři zbude poslední a musí ji vzít. Se třemi zápalkami funguje stejný nápad, tentokrát však vezmete dvě."],
+    ["Proč je pět záludné", "Z pěti zápalek můžete soupeři nechat jen dvě, tři nebo čtyři. Pokaždé má možnost vrátit vám jedinou. V další partii zkuste nechat pět zápalek právě jemu. Tuto taktiku můžete trénovat i offline."]
+  ],
+  "sauruswar": [
+    ["Jak začít souboj", "Na začátku partie máte vy i protivník po 25 kartách. Váš balíček najdete dole, soupeřův nahoře. Klepněte na svůj balíček a sledujte, kteří dva dinosauři se proti sobě postaví uprostřed stolu."],
+    ["Jak číst výsledek kola", "Vlevo vidíte svého dinosaura, vpravo protivníkova. Pod obrázkem každé karty najdete jméno a sílu. Zpráva pod dvojicí karet ukáže výsledek souboje i jméno vítěze. Na ukázce vítězí Yangchuanosaurus nad Hypsilophodonem v poměru 190 ku 20."],
+    ["Co sledovat dál", "Po každém střetu se podívejte na počty karet u obou balíčků. Hned uvidíte, jak se dosavadní souboje promítly do průběhu partie. Hrát můžete bez registrace i bez internetu."]
+  ],
+  "lizany-marias": [
+    ["Volba trumfu", "Po rozdání čtyř karet se podívejte, ve které barvě máte nejsilnější kombinaci. Když jste na řadě s volbou trumfu, vyberte na obrazovce jednu ze čtyř barev. Symbol zvoleného trumfu pak najdete pod svými kartami."],
+    ["Jak se vyznat na stole", "Vaše karty jsou dole, karty počítače nahoře. Uprostřed vidíte vynesené karty a počet karet v balíčku. U každého hráče se průběžně zobrazuje počet získaných štychů. Po odehraném štychu sledujte zprávu nad stolem, která vám řekne, kdo ho získal."],
+    ["Na co myslet před dohrávkou", "Při přebíjení sledujte, které vysoké karty už prošly hrou. Máte-li krále a svrška stejné barvy, myslete na možnost hlášky. S ubývajícími kartami v balíčku se vyplatí pamatovat si především odehrané trumfy."]
+  ]
+}
