@@ -19,3 +19,7 @@ Statický web publikovaný z větve `main` pomocí GitHub Pages. Nevyžaduje ses
 V kořeni repozitáře spusťte `python -m http.server 8000` a otevřete `http://localhost:8000/`.
 
 Při přidání aplikace aktualizujte kartu na úvodní stránce, rozcestník `privacy/index.html`, zásady soukromí a počty aplikací/her/nástrojů v úvodu a záhlavích skupin. Původní zásady mají zůstat dostupné; při změně URL přidejte přesměrování. Obsah zásad a datum účinnosti měňte pouze při skutečné změně zpracování dat.
+
+## Stránky aplikací
+
+Každá karta v `index.html` má vlastní `id` a odkaz na `apps/<id>/`. Po úpravě karet nebo společné navigace spusťte v kořeni repozitáře `python3 scripts/app_pages.py` a uložte do Gitu i vygenerované soubory v `apps/`. GitHub Pages je pak obsluhuje přímo.
